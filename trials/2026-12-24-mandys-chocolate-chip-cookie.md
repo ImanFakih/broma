@@ -2,7 +2,7 @@
 date: 2026-12-24
 recipe: mandys-chocolate-chip-cookie
 recipe_version: 1
-batch_weight_g: 706          # planned, from the sheet; not confirmed as mixed
+batch_weight_g: 650          # finished dough, weighed by Iman; about 706 g planned
 room_temp_c:
 humidity_pct:
 result: ""                # pass | adjust | fail
@@ -35,7 +35,7 @@ Planned weights are from the [cookie comparison sheet](https://claude.ai/artifac
 
 ## Process log
 
-- 2026-12-24: dough mixed, in the fridge by 21:17.
+- 2026-12-24: dough mixed, in the fridge by 21:17. Finished dough weighed 650 g. Browning the butter boils off its water (roughly 20 to 25 g); the rest is likely dough left on tools, egg size, and the lighter salt and vanilla used.
 - 2026-12-25: bake planned.
 
 ## Results
