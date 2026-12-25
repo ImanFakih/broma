@@ -1,0 +1,50 @@
+---
+date: 2026-12-24
+recipe: mandys-chocolate-chip-cookie
+recipe_version: 1
+batch_weight_g: 706          # planned, from the sheet; not confirmed as mixed
+room_temp_c:
+humidity_pct:
+result: ""                # pass | adjust | fail
+---
+
+## Goal of this trial
+
+First Mandy's chocolate chip cookie batch, made alongside the other recipe to compare the two.
+
+## Changes from last version
+
+- Salt: 1/2 tsp (scaled recipe: 6 g Maldon, about 2 tsp)
+- Vanilla: 1 tsp vanilla powder (scaled recipe: 8 g (2 tsp) vanilla extract)
+
+## Actual weights used
+
+Planned weights are from the [cookie comparison sheet](https://claude.ai/artifact/HPS1uWN3TUfamz2McCeimV), set to 12 cookies at 60 g when this was logged. Only salt and vanilla were noted as actually used.
+
+| Ingredient | Planned (g) | Actual (g) |
+|---|---|---|
+| All-purpose flour | 170 | not noted |
+| Unsalted butter, weighed before browning | 140 | not noted |
+| Granulated sugar | 50 | not noted |
+| Brown sugar | 110 | not noted |
+| Chocolate chips, chilled | 170 | not noted |
+| Egg | 50 | not noted |
+| Baking soda | 2.4 | not noted |
+| Vanilla | 8 g (2 tsp) extract | 1 tsp powder |
+| Salt | 6 g Maldon, about 2 tsp | 1/2 tsp, type not noted |
+
+## Process log
+
+- 2026-12-24: dough mixed, in the fridge by 21:17.
+- 2026-12-25: bake planned.
+
+## Results
+
+- Texture:
+- Flavour:
+- Appearance:
+- Shelf check:
+
+## Next step
+
+Bake, then taste side by side for salt and vanilla.
