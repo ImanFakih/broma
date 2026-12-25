@@ -43,6 +43,24 @@ ingredients:
 
 Very large cookie with crisp edges and a soft centre, made by creaming the butter. Source: adapted from "Maybe the Very Best Chocolate Chip Cookies" in *Making Chocolate: From Bean to Bar to S'more* by Dandelion Chocolate (Todd Masonis, Greg D'Alesandre, Lisa Vega and Molly Gore; Clarkson Potter, 2017), p. 275. Method reworded.
 
+## Ingredients
+
+For 20 cookies at 60 g dough. Percentages are of the 355 g flour.
+
+| Ingredient | Grams | % of flour | Notes |
+|---|---:|---:|---|
+| All-purpose flour | 355 g | 100.0% |  |
+| Unsalted butter | 220 g | 62.0% | room temperature |
+| Granulated sugar | 200 g | 56.3% |  |
+| Light brown sugar | 156 g | 43.9% |  |
+| Dark chocolate 70%, tempered, chopped (brand TBD) | 227 g | 63.9% | chocolatey, nutty, fudge-brownie profile |
+| Egg | 50 g | 14.1% | 1 large, weight without shell is an estimate |
+| Vanilla extract | 4 g | 1.1% | 1 tsp |
+| Baking soda | 3 g | 0.8% | 1/2 + 1/8 tsp |
+| Baking powder | 3 g | 0.8% | 1/2 + 1/8 tsp |
+| Kosher salt | 3 g | 0.8% | 1 tsp; weigh if using another salt |
+| **Total** | **1221 g** | **343.9%** | |
+
 ## Method
 
 1. With the paddle, cream the butter and both sugars on medium speed for about 3 minutes.

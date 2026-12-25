@@ -46,20 +46,42 @@ ingredients:
 
 Swedish cardamom buns: enriched cardamom dough, folded around a soft butter filling and finished with cardamom sugar. Source: "Kardemummabullar, Swedish Cardamom Buns" by Cecilia Tolone. Amounts here are Iman's half batch of that recipe, with slightly less yeast. The method is reworded from the source.
 
-## Baker's percentages
+## Ingredients
 
-Percent of the 550 g flour.
+For about 14 to 16 buns at 80-90 g (calculated, not counted). Percentages are of the 550 g flour.
 
-| Ingredient | Dough | Filling | Cardamom sugar |
-|---|---|---|---|
-| Flour | 100% | | |
-| Milk | 45.5% | | |
-| Sugar | 18.2% | 22.7% | 9.1% |
-| Butter | 18.2% | 27.3% | |
-| Cardamom | 2.1% | | 3.6% |
-| Instant yeast | 1.6% | | |
-| Vanilla | | 0.3% | |
-| Salt | 1.4% | 0.3% | |
+**Dough**
+
+| Ingredient | Grams | % of flour | Notes |
+|---|---:|---:|---|
+| All-purpose flour | 550 g | 100.0% |  |
+| Nonfat milk | 250 g | 45.5% |  |
+| Sugar | 100 g | 18.2% |  |
+| Butter | 100 g | 18.2% | room temperature |
+| Ground cardamom | 11.5 g | 2.1% |  |
+| Instant yeast | 9 g | 1.6% | just under 1 tbsp, weight is an estimate; an exact half of the source is 11.5 g dry |
+| Salt | 7.5 g | 1.4% |  |
+| **Total** | **1028 g** | **186.9%** | |
+
+**Filling**
+
+| Ingredient | Grams | % of flour | Notes |
+|---|---:|---:|---|
+| Butter | 150 g | 27.3% | very soft |
+| Sugar | 125 g | 22.7% |  |
+| Vanilla sugar or vanilla extract | 1.5 g | 0.3% |  |
+| Salt | 1.5 g | 0.3% |  |
+| **Total** | **278 g** | **50.5%** | |
+
+**Cardamom sugar**
+
+| Ingredient | Grams | % of flour | Notes |
+|---|---:|---:|---|
+| Sugar | 50 g | 9.1% |  |
+| Cardamom | 20 g | 3.6% | can be reduced; the source ratio is intense |
+| **Total** | **70 g** | **12.7%** | |
+
+Whole batch: 1376 g.
 
 ## Method
 

@@ -40,6 +40,23 @@ ingredients:
 
 Rich brown butter cookie, golden at the edges and very soft in the centre. Mixed by hand. Source: Iman's own recipe notes.
 
+## Ingredients
+
+For 12 cookies at about 60 g dough. Percentages are of the 170 g flour.
+
+| Ingredient | Grams | % of flour | Notes |
+|---|---:|---:|---|
+| All-purpose flour | 170 g | 100.0% |  |
+| Unsalted butter | 140 g | 82.4% | weighed before browning |
+| Granulated sugar | 50 g | 29.4% |  |
+| Brown sugar | 110 g | 64.7% |  |
+| Chocolate chips (brand TBD) | 170 g | 100.0% | chilled; original says 185 g, reduced per Iman's note |
+| Egg | 50 g | 29.4% | 1 large, room temperature; weight without shell is an estimate |
+| Vanilla extract | 8 g | 4.7% | 2 tsp, estimated at 4 g per tsp |
+| Baking soda | 2.4 g | 1.4% | 1/2 tsp, estimated at 4.8 g per tsp |
+| Maldon flaky sea salt | 6 g | 3.5% | 2 tsp, estimated at 3 g per tsp; for family use 1 tsp (3 g) |
+| **Total** | **706.4 g** | **415.5%** | |
+
 ## Method
 
 1. Take the egg out of the fridge and put the chocolate in.
