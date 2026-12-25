@@ -1,0 +1,66 @@
+---
+title: Mandy's Chocolate Chip Cookie
+id: mandys-chocolate-chip-cookie
+category: pastry
+status: testing
+version: 1
+batch_weight_g: 706.4
+yield: "12 cookies at about 60 g dough"
+shelf_life: "several days (source recipe, untested)"
+storage: "airtight container"
+allergens: [milk, egg, gluten]   # check the chocolate label for soy
+ingredients:
+  - name: All-purpose flour
+    grams: 170
+  - name: Unsalted butter
+    grams: 140
+    notes: "weighed before browning"
+  - name: Granulated sugar
+    grams: 50
+  - name: Brown sugar
+    grams: 110
+  - name: Chocolate chips (brand TBD)
+    grams: 170
+    notes: "chilled; original says 185 g, reduced per Iman's note"
+  - name: Egg
+    grams: 50
+    notes: "1 large, room temperature; weight without shell is an estimate"
+  - name: Vanilla extract
+    grams: 8
+    notes: "2 tsp, estimated at 4 g per tsp"
+  - name: Baking soda
+    grams: 2.4
+    notes: "1/2 tsp, estimated at 4.8 g per tsp"
+  - name: Maldon flaky sea salt
+    grams: 6
+    notes: "2 tsp, estimated at 3 g per tsp; for family use 1 tsp (3 g)"
+---
+
+## Concept
+
+Rich brown butter cookie, golden at the edges and very soft in the centre. Mixed by hand. Source: Iman's own recipe notes.
+
+## Method
+
+1. Take the egg out of the fridge and put the chocolate in.
+2. Heat the oven to 375 °F (190 °C).
+3. Whisk the brown sugar, granulated sugar and salt in a large bowl.
+4. Melt the butter in a small saucepan over medium heat, whisking gently as it foams. Take it off the heat when the foam starts to subside and the butter browns and smells nutty, about 6 minutes in total.
+5. Whisk the butter into the sugars. Cool to lukewarm, about 5 to 10 minutes.
+6. Whisk in the egg, then the baking soda and vanilla.
+7. Stir in the flour with a spatula. The dough should be thick but spoonable; if runny, chill 15 to 30 minutes. Stir in the chocolate.
+8. Scoop 12 balls of 60 g onto a lined baking sheet, in 3 rows of 4.
+9. Bake 12 to 13 minutes, until golden and semi-firm at the edges but still very soft in the centre.
+10. Cool on the tray for a few minutes, then move to a wire rack.
+
+## Critical control points
+
+- Take the butter off the heat as soon as it browns and smells nutty.
+- Let the butter and sugar cool to lukewarm before adding the egg.
+- Go by 60 g per cookie. The original also says 2 tbsp, which is smaller.
+
+## Tasting notes
+
+## Changelog
+
+- v1 (2026-12-24): Iman's recipe, in grams, with 170 g chocolate
