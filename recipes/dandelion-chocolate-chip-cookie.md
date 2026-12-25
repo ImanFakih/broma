@@ -41,7 +41,7 @@ ingredients:
 
 ## Concept
 
-Very large cookie with crisp edges and a soft centre, made by creaming the butter. Source: "Maybe the Very Best Chocolate Chip Cookies", from the cookbook pages Iman shared.
+Very large cookie with crisp edges and a soft centre, made by creaming the butter. Source: adapted from "Maybe the Very Best Chocolate Chip Cookies" in *Making Chocolate: From Bean to Bar to S'more* by Dandelion Chocolate (Todd Masonis, Greg D'Alesandre, Lisa Vega and Molly Gore; Clarkson Potter, 2017), p. 275. Method reworded.
 
 ## Method
 
