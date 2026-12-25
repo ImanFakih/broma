@@ -14,7 +14,7 @@ First Dandelion chocolate chip cookie batch, made alongside the other recipe to 
 
 ## Changes from last version
 
-- Salt: 1/4 tsp (scaled recipe: 1.8 g kosher, about 0.6 tsp)
+- Salt: 1/4 tsp fine iodized, about 1.5 g at 6 g per tsp (scaled recipe: 1.8 g kosher, about 0.6 tsp)
 - Vanilla: 1/2 tsp vanilla powder (scaled recipe: 2.4 g (0.6 tsp) vanilla extract)
 
 ## Actual weights used
@@ -32,7 +32,7 @@ Planned weights are from the [cookie comparison sheet](https://claude.ai/artifac
 | Baking soda | 1.8 | not noted |
 | Baking powder | 1.8 | not noted |
 | Vanilla | 2.4 g (0.6 tsp) extract | 1/2 tsp powder |
-| Salt | 1.8 g kosher, about 0.6 tsp | 1/4 tsp, type not noted |
+| Salt | 1.8 g kosher, about 0.6 tsp | 1/4 tsp fine iodized (about 1.5 g) |
 
 ## Process log
 

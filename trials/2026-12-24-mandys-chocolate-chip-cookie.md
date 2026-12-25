@@ -14,7 +14,7 @@ First Mandy's chocolate chip cookie batch, made alongside the other recipe to co
 
 ## Changes from last version
 
-- Salt: 1/2 tsp (scaled recipe: 6 g Maldon, about 2 tsp)
+- Salt: 1/2 tsp fine iodized, about 3 g at 6 g per tsp (scaled recipe: 6 g Maldon, about 2 tsp)
 - Vanilla: 1 tsp vanilla powder (scaled recipe: 8 g (2 tsp) vanilla extract)
 
 ## Actual weights used
@@ -31,7 +31,7 @@ Planned weights are from the [cookie comparison sheet](https://claude.ai/artifac
 | Egg | 50 | not noted |
 | Baking soda | 2.4 | not noted |
 | Vanilla | 8 g (2 tsp) extract | 1 tsp powder |
-| Salt | 6 g Maldon, about 2 tsp | 1/2 tsp, type not noted |
+| Salt | 6 g Maldon, about 2 tsp | 1/2 tsp fine iodized (about 3 g) |
 
 ## Process log
 
