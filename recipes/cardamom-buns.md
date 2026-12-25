@@ -12,7 +12,7 @@ allergens: [milk, gluten, egg]   # egg only if finished with egg wash
 ingredients:
   - name: "Dough: all-purpose flour"
     grams: 500
-    notes: "an exact half of the source is 550 g, which made a dry dough"
+    notes: "exact half of the source is 550 g; reduced because the first attempt was dry"
   - name: "Dough: nonfat milk"
     grams: 250
   - name: "Dough: sugar"
@@ -55,7 +55,7 @@ For 14 buns (12 at about 95 g, 2 at about 80 g). Percentages are of the 500 g fl
 
 | Ingredient | Grams | % of flour | Notes |
 |---|---:|---:|---|
-| All-purpose flour | 500 g | 100.0% | an exact half of the source is 550 g, which made a dry dough |
+| All-purpose flour | 500 g | 100.0% | exact half of the source is 550 g; reduced because the first attempt was dry |
 | Nonfat milk | 250 g | 50.0% |  |
 | Sugar | 100 g | 20.0% |  |
 | Butter | 100 g | 20.0% | room temperature |
