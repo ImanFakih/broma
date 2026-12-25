@@ -35,7 +35,7 @@ Planned weights are from the [cookie comparison sheet](https://claude.ai/artifac
 
 ## Process log
 
-- 2026-12-24: dough mixed, in the fridge by 21:17. Finished dough weighed 650 g. Browning the butter boils off its water (roughly 20 to 25 g); the rest is likely dough left on tools, egg size, and the lighter salt and vanilla used.
+- 2026-12-24: dough mixed, in the fridge by 21:17. Finished dough weighed 650 g, so closer to 10 to 11 cookies at 60 g than the planned 12. Browning the butter boils off its water (roughly 20 to 25 g); the rest is likely dough left on tools, egg size, and the lighter salt and vanilla used.
 - 2026-12-25: bake planned.
 
 ## Results
