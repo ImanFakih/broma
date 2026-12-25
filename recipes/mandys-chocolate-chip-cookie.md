@@ -5,7 +5,7 @@ category: pastry
 status: testing
 version: 1
 batch_weight_g: 706.4   # raw ingredients; finished dough weighs about 650 g
-yield: "about 650 g finished dough: 12 cookies at 54 g, or 10 at 60 g with some left over"
+yield: "about 650 g finished dough: 10 to 11 cookies at 60 g, or 12 at 54 g"
 shelf_life: "several days (source recipe, untested)"
 storage: "airtight container"
 allergens: [milk, egg, gluten]   # check the chocolate label for soy
@@ -42,7 +42,7 @@ Rich brown butter cookie, golden at the edges and very soft in the centre. Mixed
 
 ## Ingredients
 
-Makes about 650 g of finished dough: 12 cookies at 54 g, or 10 at 60 g with some left over. Percentages are of the 170 g flour.
+Makes about 650 g of finished dough: 10 to 11 cookies at 60 g, or 12 at 54 g. Percentages are of the 170 g flour.
 
 | Ingredient | Grams | % of flour | Notes |
 |---|---:|---:|---|
@@ -57,7 +57,7 @@ Makes about 650 g of finished dough: 12 cookies at 54 g, or 10 at 60 g with some
 | Maldon flaky sea salt | 6 g | 3.5% | 2 tsp, estimated at 3 g per tsp; for family use 1 tsp (3 g) |
 | **Total before mixing** | **706.4 g** | **415.5%** | |
 
-**Finished dough: about 650 g**, as weighed by Iman. Browning the butter boils off its water, roughly 20 to 25 g of the difference. The rest is likely dough left on the pan, bowl and tools, plus normal variation in egg weight.
+**Finished dough: about 650 g**, as weighed by Iman on 2026-12-24, so closer to 10 to 11 cookies at 60 g than 12. Browning the butter boils off its water, roughly 20 to 25 g of the difference. The rest is likely dough left on the pan, bowl and tools, plus normal variation in egg weight.
 
 ## Method
 
