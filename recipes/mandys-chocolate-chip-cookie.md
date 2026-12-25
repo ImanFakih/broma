@@ -38,7 +38,7 @@ ingredients:
 
 ## Concept
 
-Rich brown butter cookie, golden at the edges and very soft in the centre. Mixed by hand. Source: Iman's own recipe notes.
+Rich brown butter cookie, golden at the edges and very soft in the centre. Mixed by hand. Source: adapted from "Mandy's Chocolate Chip Cookies" in *Mandy's Gourmet Salads: Recipes for Lettuce and Life* by Mandy Wolfe, Rebecca Wolfe and Meredith Erickson, p. 208. Some ingredient amounts are modified by Iman. Method reworded.
 
 ## Ingredients
 
@@ -80,4 +80,4 @@ For 12 cookies at about 60 g dough. Percentages are of the 170 g flour.
 
 ## Changelog
 
-- v1 (2026-12-24): Iman's recipe, in grams, with 170 g chocolate
+- v1 (2026-12-24): adapted from the source recipe with Iman's modified amounts, in grams
