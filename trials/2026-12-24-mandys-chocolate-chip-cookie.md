@@ -41,6 +41,7 @@ Planned weights are from the [cookie comparison sheet](https://claude.ai/artifac
 ## Results
 
 - Texture:
+- Overall: Iman preferred this over Dandelion.
 - Flavour:
 - Appearance: 60 g cookies are too small.
 - Shelf check:
@@ -49,4 +50,4 @@ Planned weights are from the [cookie comparison sheet](https://claude.ai/artifac
 
 Next time, make the cookies 80 to 90 g each instead of 60 g. A 650 g batch gives 8 at about 81 g.
 
-Bake, then taste side by side for salt and vanilla.
+Try less chocolate: 150 g instead of 170 g.

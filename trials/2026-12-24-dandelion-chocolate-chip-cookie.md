@@ -42,10 +42,11 @@ Planned weights are from the [cookie comparison sheet](https://claude.ai/artifac
 ## Results
 
 - Texture:
+- Overall: Iman preferred Mandy's.
 - Flavour:
 - Appearance:
 - Shelf check:
 
 ## Next step
 
-Bake, then taste side by side for salt and vanilla.
+None planned yet. Mandy's is going forward to the next trial.
