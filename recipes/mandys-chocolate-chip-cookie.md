@@ -80,6 +80,13 @@ Makes about 650 g of finished dough: 8 cookies at about 81 g (target 80 to 90 g 
 
 ## Tasting notes
 
+- 2026-12-25: Iman preferred this over the Dandelion cookie (trial 2026-12-24).
+
+## Next trial
+
+- Chocolate 150 g instead of 170 g (88.2% of flour instead of 100%), everything else the same.
+- Expect about 630 g finished dough: 8 cookies at about 79 g, or 7 at 90 g.
+
 ## Changelog
 
 - v2 (2026-12-25): cookie size raised from 60 g to 80 to 90 g, because 60 g was too small (trial 2026-12-24); ingredient amounts unchanged
