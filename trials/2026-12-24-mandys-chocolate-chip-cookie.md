@@ -42,9 +42,11 @@ Planned weights are from the [cookie comparison sheet](https://claude.ai/artifac
 
 - Texture:
 - Flavour:
-- Appearance:
+- Appearance: 60 g cookies are too small.
 - Shelf check:
 
 ## Next step
+
+Next time, make the cookies 80 to 90 g each instead of 60 g. A 650 g batch gives 8 at about 81 g.
 
 Bake, then taste side by side for salt and vanilla.
